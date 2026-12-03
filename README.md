@@ -1,4 +1,4 @@
-# 🏦 Bank Analytics
+#  Bank Analytics
 
 An end-to-end Bank Analytics project that explores banking data using **SQL, Excel, Power BI, and Tableau**. The goal is to transform raw banking data into meaningful, actionable insights on customer demographics, account activities, transactions, loan performance, and overall banking operations.
 
